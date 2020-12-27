@@ -82,7 +82,7 @@ We divided this process into three discrete steps ([link to the code](https://gi
 
 ## Models
 
-We have an input of $[num\_nodes, time\_stamp]$, and we aim to predict the output of each node at time $t+1$ given previous time stamps.
+We have an input of <img src="https://rawgit.com/kdhingra307/ETA (fetch/master/svgs/828e6eea37b7b2bde3d4da289249614f.svg?invert_in_darkmode" align=middle width=182.45568659999998pt height=24.65753399999998pt/>, and we aim to predict the output of each node at time <img src="https://rawgit.com/kdhingra307/ETA (fetch/master/svgs/628783099380408a32610228991619a8.svg?invert_in_darkmode" align=middle width=34.24649744999999pt height=21.18721440000001pt/> given previous time stamps([link to the code](https://github.com/kdhingra307/ETA)).
 
 - Models
   - Mean Model
@@ -141,3 +141,5 @@ We have an input of $[num\_nodes, time\_stamp]$, and we aim to predict the outpu
                | ----- | ------ | ------ | ------ | ------ |
                | Mean  | 0.436  | 1.05   | 1.025  | 0.325  |
                | LSTM  | 0.3278 | 0.3868 | 0.6201 | 0.3801 |
+            
+            
